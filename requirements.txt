@@ -1,0 +1,11 @@
+# Local dev: Intel Mac, Python 3.11 (via uv).
+# PyTorch 2.2.2 is the last release with Intel Mac builds, and it needs NumPy 1.x.
+# Model runs from Week 2 onwards happen on Colab, which has its own environment.
+torch==2.2.2
+torchvision==0.17.2
+numpy<2
+pandas
+matplotlib
+jupyter
+ipykernel
+tqdm
