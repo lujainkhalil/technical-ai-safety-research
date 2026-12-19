@@ -1,0 +1,11 @@
+# Local dev: Intel Mac, Python 3.11 (via uv).
+# PyTorch 2.2.2 is the last release with Intel Mac wheels, and it needs NumPy 1.x.
+# VLM runs happen on Colab, which has its own environment.
+# Add packages here when a project needs them (gymnasium in Week 2, inspect-ai in Week 4).
+torch==2.2.2
+numpy<2
+pandas
+matplotlib
+jupyter
+ipykernel
+tqdm
