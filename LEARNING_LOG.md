@@ -16,13 +16,14 @@ Next:
 
 ```
 ## Week N · dates
-Hours: X / 25
+Own hours: X / 15 (courses: Xh, not counted)
 Flagship:
 Mini project:
 Article: (link)
 Papers read:
 Blocked:
 Scores (0–5): knowledge _ · coding _ · methodology _ · critical thinking _ · communication _
+This week's area: enjoyment _ / 5 · aptitude _ / 5 (judged by output)
 Evidence for scores:
 Change for next week:
 ```
@@ -31,7 +32,7 @@ Change for next week:
 
 ## Week 1 · 19–27 Dec 2026
 
-Hours: 0 / 25
+Own hours: 0 / 15
 
 ### 2026-12-19 · Day 1 · h
 Did:

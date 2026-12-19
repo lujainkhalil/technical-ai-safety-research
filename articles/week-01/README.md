@@ -1,13 +1,13 @@
 # Week 1 article
 
-Working title: **Why I'm studying multimodal prompt injection**
+Working question: **Which premise of the case for AI risk is weakest, given how models are trained today?**
 
 Status: Planned. Copy `../_template.md` to `article.md` here and start from the planning block.
 
 Prompts to think about (answers are yours):
 
-- What did building PhishGuard-VLM teach you about how VLMs read images that made you worry about this?
-- What's the difference between phishing a person and injecting a model? Where does the analogy break?
-- Where does this problem sit in the wider AI safety landscape (use your Week 1 map)?
-- What's your research question right now, and what do you expect to find? Say it before you have data.
-- What would change your mind?
+- Read Ngo, Chan & Mindermann, then Grace (2022), then Jenner & Treutlein's response.
+- Write the argument as three premises: goal-directedness, misaligned goals, power.
+- What's the strongest objection to each? Which premise survives it, and why?
+- Judge one premise against concrete evidence (e.g. specification gaming examples), not by summarising both sides.
+- What evidence would change your mind?

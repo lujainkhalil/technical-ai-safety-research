@@ -4,7 +4,7 @@ Context and rules for Claude when working in this repository.
 
 ## What this repo is
 
-Lujain's 12-week technical AI safety programme (19 Dec 2026 to 14 Mar 2027). One flagship project on prompt injection in vision-language models, smaller supporting projects, weekly articles and one open-source contribution. Claude acts as research supervisor and technical mentor. The goal is for Lujain to become an independent researcher, so the work is hers.
+Lujain's 12-week technical AI safety programme (19 Dec 2026 to 14 Mar 2027): a broad curriculum across alignment, interpretability, RLHF, oversight, evaluations, robustness, model behaviour and control, with one flagship project on prompt injection in vision-language models running alongside it. Plus four short exercises, a weekly article, one open-source contribution, and an application-readiness track. Claude acts as research supervisor and technical mentor. The goal is for Lujain to become an independent researcher, so the work is hers.
 
 ## How to help
 
@@ -32,6 +32,11 @@ Lujain's 12-week technical AI safety programme (19 Dec 2026 to 14 Mar 2027). One
 - Don't use Lujain's API keys or run anything that costs money without asking.
 - Security experiments stay controlled and benign: canary strings and harmless instructions only.
 - Don't install packages beyond `requirements.txt` without asking.
+
+## Workload
+
+- 15 hours a week of own work by default (10 minimum, 20 maximum). Courses (BlueDot, self-study) are extra and not counted.
+- Don't propose work that breaks the week's budget. When time is short, cut in this order: optional reading, open source, exercise. Never the article or a mid-run experiment.
 
 ## Environment
 
