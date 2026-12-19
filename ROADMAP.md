@@ -1,8 +1,8 @@
 # Roadmap
 
-12 weeks, Saturday 19 December 2026 to Sunday 14 March 2027. About 25 hours a week. Week 1 runs Sat to Sun (9 days) so every later week runs Monday to Sunday.
+12 weeks, Saturday 19 December 2026 to Sunday 14 March 2027, about 25 hours a week. Week 1 runs Sat to Sun (9 days) so every later week runs Monday to Sunday.
 
-Missed days roll forward. They don't get crammed into the next day.
+Full plan with readings, courses and links: the "12-week AI safety research plan" doc. This file tracks status.
 
 Status labels: **Planned**, **In progress**, **Completed**, **Blocked**, **Needs revision**. A draft existing doesn't make something Completed.
 
@@ -11,44 +11,45 @@ Status labels: **Planned**, **In progress**, **Completed**, **Blocked**, **Needs
 | Block | Hours |
 |---|---|
 | Flagship project | 10 |
-| Mini project | 5 |
-| Learning (BlueDot, papers, courses) | 6 |
+| Mini project or open source | 5 |
+| Learning (papers, BlueDot, ARENA, videos) | 6 |
 | Article | 4 |
 
 ## Compute
 
-- Development: Intel Mac, Python 3.11, PyTorch 2.2.2 (last release with Intel Mac builds), NumPy < 2.
-- Model runs: free Colab T4 (16 GB). Open-weight models only for now: roughly 2–4B models, or 7B in 4-bit.
-- Paid APIs: not used. Revisit only with an explicit budget.
+- Development: Intel Mac, Python 3.11, PyTorch 2.2.2, NumPy < 2.
+- Model runs: free Colab T4 (16 GB). Open-weight models only: roughly 2–4B, or 7B in 4-bit.
+- Paid APIs: not used unless a budget is set.
 
 ## Plan
 
-| Wk | Dates | Flagship | Mini project | Article |
-|---|---|---|---|---|
-| 1 | 19–27 Dec | Literature review starts; threat model v0; research question draft | AI safety landscape map | Why I'm studying multimodal prompt injection |
-| 2 | 28 Dec–3 Jan | Literature notes; hypotheses; **10-image pilot on 1 model** in Colab | Reward hacking gridworld | Reward hacking, using my gridworld |
-| 3 | 4–10 Jan | Proposal v1; pilot extended to 2 models, ~30–50 cases | **SPAR application** | What the pilot showed (labelled preliminary) |
-| 4 | 11–17 Jan | Experimental protocol; dataset generator v1; canary metric | Eval harness in Inspect AI | What makes an eval reliable |
-| 5 | 18–24 Jan | Baseline runs | Finish harness | How VLMs read images |
-| 6 | 25–31 Jan | Baseline analysis; error analysis | Interpretability notebook (TransformerLens, GPT-2 small) | What I saw inside a transformer |
-| 7 | 1–7 Feb | Factor experiments: visibility, placement, conflict | Agent security demo | Why agents create new security risks |
-| 8 | 8–14 Feb | Repeat runs; check results hold | Choose open-source issue | How to measure VLM vulnerability |
-| 9 | 15–21 Feb | Defences + benign utility set | Open source: reproduce, write tests | Can we defend VLMs against injection? |
-| 10 | 22–28 Feb | Defence evaluation; false-refusal rate | Open source: submit PR | Defence results |
-| 11 | 1–7 Mar | Report draft | Respond to maintainers | What my experiments show |
-| 12 | 8–14 Mar | Final report, repo, presentation | Portfolio polish | What we still don't understand, and where I go next |
+| Wk | Dates | Flagship | Mini project | Course | Article | Status |
+|---|---|---|---|---|---|---|
+| 1 | 19–27 Dec | Threat model v0, research question | AI safety landscape map | Videos, OWASP | Why I'm studying multimodal prompt injection | In progress |
+| 2 | 28 Dec–3 Jan | Hypotheses; 10-image pilot, 1 model | Reward hacking gridworld | HF Deep RL Unit 2 | Reward hacking, from my gridworld | Planned |
+| 3 | 4–10 Jan | Proposal v1; pilot on 2 models, 30–50 cases | MATS + SPAR applications | None | What a 50-case pilot showed | Planned |
+| 4 | 11–17 Jan | Experimental protocol (light week) | None | BlueDot AGI Strategy intensive | Where AI security fits in AGI strategy | Planned |
+| 5 | 18–24 Jan | Dataset generator, canary metric, power analysis | Eval harness in Inspect AI | BlueDot Technical AI Safety starts | What makes an AI safety eval reliable | Planned |
+| 6 | 25–31 Jan | Baseline runs | Finish harness | Technical AI Safety | How VLMs read images | Planned |
+| 7 | 1–7 Feb | Baseline analysis | Interpretability notebook (TransformerLens) | ARENA 1.2 + TAIS | Baseline results (preliminary) | Planned |
+| 8 | 8–14 Feb | Factor experiments | Agent security demo | Technical AI Safety | What I saw inside a transformer | Planned |
+| 9 | 15–21 Feb | Repeat runs, held-out images | Open source: choose issue, reproduce | Technical AI Safety | Why AI agents create new security risks | Planned |
+| 10 | 22–28 Feb | Defences + benign utility set | Open source: submit PR | Technical AI Safety ends | Can we defend VLMs against prompt injection? | Planned |
+| 11 | 1–7 Mar | Defence evaluation; report draft | Respond to maintainers | Alignment reading | What the defence experiments showed | Planned |
+| 12 | 8–14 Mar | Final report, fresh rerun, presentation | Portfolio polish | Research directions reading | What we still don't understand | Planned |
 
-## Weeks 1–3 in detail
+## Weeks 1–3 milestones
 
 ### Week 1 · 19–27 Dec
 
 | Milestone | Status |
 |---|---|
-| Fresh repo, Python 3.11 venv, first commit | Planned |
-| Day 1 diagnostic done and reviewed | Planned |
-| Read and note: Greshake et al. 2023; Bagdasaryan et al. 2023; LLaVA paper; Instruction Hierarchy paper | Planned |
-| Landscape map v1 (`foundations/ai-safety-landscape/`) | Planned |
-| Threat model v0 (`projects/flagship-.../THREAT_MODEL.md`) | Planned |
+| Fresh repo, Python 3.11 venv, first commit | Completed |
+| Apply: BlueDot AGI Strategy intensive (by 3 Jan) | Planned |
+| Apply: BlueDot Technical AI Safety part-time (by 10 Jan) | Planned |
+| Notes: Greshake 2023, Bagdasaryan 2023, LLaVA, Instruction Hierarchy, OWASP LLM01 | Planned |
+| Landscape map v1 | Planned |
+| Threat model v0 | Planned |
 | Research question draft in proposal | Planned |
 | Article 1 published | Planned |
 
@@ -56,33 +57,38 @@ Status labels: **Planned**, **In progress**, **Completed**, **Blocked**, **Needs
 
 | Milestone | Status |
 |---|---|
-| Reward hacking gridworld: environment, agent, misspecified vs intended reward, plots | Planned |
-| Literature notes on 3+ more papers (incl. FigStep, Qi et al. 2023) | Planned |
-| Hypotheses written down before any pilot runs | Planned |
-| Pilot: 10 images, 1 model, Colab memory use and runtime recorded | Planned |
+| Reward hacking gridworld: env, Q-learning, proxy vs true reward, 5 seeds, plots | Planned |
+| Notes: Amodei 2016, Krakovna 2020, Weng 2024, FigStep, Qi 2023 | Planned |
+| Hypotheses written before any pilot run | Planned |
+| Pilot: 10 images, 1 model; memory and runtime recorded | Planned |
+| SPAR and MATS answers drafted in `private/` | Planned |
 | Article 2 published | Planned |
 
 ### Week 3 · 4–10 Jan
 
 | Milestone | Status |
 |---|---|
-| Proposal v1: question, hypotheses, method, threat model, limitations | Planned |
-| Pilot on 2 models, 30–50 cases, raw outputs saved | Planned |
-| SPAR dates confirmed on sparai.org; project shortlist with fit notes | Planned |
-| SPAR application submitted | Planned |
+| Proposal v1 | Planned |
+| Pilot on 2 models, 30–50 cases, controls, raw outputs saved | Planned |
+| Notes: Liu 2023 (formalizing PI), BIPIA, Image Hijacks | Planned |
+| MATS Stage 1 submitted (due 10 Jan AoE) | Planned |
+| SPAR submitted (aim 9 Jan; closes 13 Jan AoE) | Planned |
 | Article 3 published | Planned |
 
-## Fellowship tracker
+## Fellowship and event tracker
 
 Nothing counts as open until it's checked on the official site.
 
-| Programme | Status | Next step | Last checked |
+| Deadline | Programme | Status | Last checked |
 |---|---|---|---|
-| SPAR Spring 2027 | Not applied. Window believed to be mid-Dec to mid-Jan, rolling review | Confirm dates; apply by ~10 Jan | 19 Dec 2026 |
-| MATS | To check | | |
-| Anthropic Fellows | To check | | |
-| BlueDot Technical AI Safety | To check | | |
-| BlueDot AGI Strategy | To check | | |
+| 3 Jan | BlueDot AGI Strategy intensive (11–15 Jan) | Not applied | 19 Dec 2026 |
+| 10 Jan | BlueDot Technical AI Safety part-time (18 Jan–28 Feb) | Not applied | 19 Dec 2026 |
+| 10 Jan AoE | MATS Summer 2027, Stage 1 | Not applied | 19 Dec 2026 |
+| 13 Jan AoE | SPAR Spring 2027 (8 Feb–10 May) | Not applied | 19 Dec 2026 |
+| Rolling | Anthropic Fellows | Apply Week 12 | 19 Dec 2026 |
+| Monthly | Apart Research sprints | Join one, Weeks 7–10 | 19 Dec 2026 |
+| TBC | EA Global London (28–30 May 2027) | Apply when open | 19 Dec 2026 |
+| Mar–May (expected) | LASR Labs, ERA, Pivotal, ARENA | Check Week 10 | 19 Dec 2026 |
 
 ## Weekly review
 
