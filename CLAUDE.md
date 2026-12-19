@@ -44,10 +44,10 @@ Lujain's 12-week technical AI safety programme (19 Dec 2026 to 14 Mar 2027). One
 
 - `projects/flagship-multimodal-prompt-injection/` main project: PROPOSAL, THREAT_MODEL, EXPERIMENT_LOG, literature notes.
 - `projects/NN-name/` smaller projects, added when they start.
-- `foundations/` landscape map, paper notes, diagnostic.
+- `foundations/` landscape map and paper notes.
 - `articles/week-NN/` one article per week; `articles/_template.md`.
 - `resources/reading-tracker.md`, `open_source/contribution-log.md`.
-- `private/` is gitignored: diagnostic answers, application drafts, anything not ready to publish.
+- `private/` is gitignored: application drafts, anything not ready to publish.
 
 ## Status labels
 
